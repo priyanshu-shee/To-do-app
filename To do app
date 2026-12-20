@@ -1,0 +1,10 @@
+# To-Do List App
+
+A simple command-line to-do list made with Python.
+
+## Features
+- View, add and delete tasks
+- Tasks are saved in tasks.txt
+
+## How to run
+python todo_app.py
